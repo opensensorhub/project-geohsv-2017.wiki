@@ -13,6 +13,7 @@ We're thinking of using the following sensors in this project:
     - Tasking cameras and UAVs
   - 360 Cam
   - Vehicle/Body/Drop Cams (including Android phones)
+  - Vehicle/Personnel Location
   - Data Mining from Twitter Feeds
   - Ground Robot?
   - Smart Lamp Posts?
