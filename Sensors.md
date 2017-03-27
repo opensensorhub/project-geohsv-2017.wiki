@@ -5,10 +5,12 @@ We're thinking of using the following sensors in this project:
   - ZWave sensor network pre-deployed inside VBCC
   - Deploy new ZWave sensors during demo?
   - Solo UAV with GoPro camera (and/or FLIR camera)
-  - Laser Range Finder (for tasking cameras and UAVs)
+  - Laser Range Finder
+    - Tagging location
+    - Tasking cameras and UAVs
   - 360 Cam
-  - Vehicle/Body/Drop Cam (including Android phones)
-  - Data Minnig from Twitter Feeds
+  - Vehicle/Body/Drop Cams (including Android phones)
+  - Data Mining from Twitter Feeds
   - Ground Robot?
   - Smart Lamp Posts?
   
