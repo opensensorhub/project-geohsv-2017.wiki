@@ -18,4 +18,5 @@ We're thinking of using the following sensors in this project:
   - Ultra Wide Band (UWB) Indoor Positioning System
   - Ground Robot?
   - Smart Lamp Posts?
+  - FR Health monitoring
   
