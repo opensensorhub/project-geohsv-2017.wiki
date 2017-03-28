@@ -15,6 +15,7 @@ We're thinking of using the following sensors in this project:
   - Vehicle/Body/Drop Cams (including Android phones)
   - Vehicle/Personnel Location
   - Data Mining from Twitter Feeds
+  - Ultra Wide Band (UWB) Indoor Positioning System
   - Ground Robot?
   - Smart Lamp Posts?
   
