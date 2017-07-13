@@ -1,6 +1,6 @@
 ## Part1 - Outdoor, VBC surroundings
 
-* City Hall Camera
+* 1x City Hall Camera
   - View location + orientation on map
   - View video feed in window
   - PTZ tracking of first responders
@@ -9,7 +9,7 @@
   - PTZ pointing on map clicks
   - Image/Video draping on terrain and city buildings
 
-* Solo drone
+* 1x Solo drone
   - Flying above VBC? or parking garage?
   - View location and orientation on map
   - View video feed in window
@@ -17,18 +17,25 @@
   - Tasking with LRF?
   - Tasking with map clicks
 
-* Analyst
+* 1x Analyst
   - Draw features on map with label -> push to WFS-T
 
-* First responders with Android phones
+* 3x First responders with Android phones
   - View location and orientation on map
   - View video feed in window
   - Source for PTZ tracking
 
-* Twitter feeds
+* 1x Twitter feed
   - View on map
   - View on scrolling sidebar
   - Forward to private OSH channel?
+
+* 1x Laser Range Finder
+  - View shots on map
+  - Source for PTZ tracking
+
+* 10x simulated vehicle and people tracks
+  - Add simulated tracks after the demo (also simulate time tags)
 
 
 ## Part 2 - Indoor, Inside VBC
