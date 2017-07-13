@@ -17,6 +17,9 @@
   - Tasking with LRF?
   - Tasking with map clicks
 
+* Analyst
+  - Draw features on map with label -> push to WFS-T
+
 * First responders with Android phones
   - View location and orientation on map
   - View video feed in window
@@ -31,6 +34,17 @@
 ## Part 2 - Indoor, Inside VBC
 
 * VBC Axis Cameras
-  - View location and orientation on floorplan
+  - View location and orientation on floor plan
+  - View video feed in window
   - PTZ tracking?
-  - 
+
+* UWB positioning
+  - View tag(s) location on floor plan
+  - Source for PTZ tracking?
+
+* First responders with Android phones
+  - View video feed in window
+  - Location transition with UWB?
+
+* Door and Motion sensors (via SmartThings API)
+  - View sensor location and state on floor plan
